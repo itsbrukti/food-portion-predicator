@@ -1,0 +1,131 @@
+{
+  "version": "20261216_200648",
+  "algorithm": "RandomForest",
+  "trained_at": "2026-12-16T20:06:48.210966",
+  "dataset_rows": 189,
+  "dataset_source": "Kaggle Restaurant Sales Report 2024-2025 (Restaurant 3 processed training dataset)",
+  "operational_readiness": "demo_only_until_validated_restaurant_records_are_available",
+  "train_rows": 128,
+  "val_rows": 30,
+  "test_rows": 31,
+  "features": [
+    "item_id",
+    "category",
+    "unit",
+    "day_of_week",
+    "weather_condition",
+    "day_of_week_num",
+    "month",
+    "is_weekend",
+    "is_holiday",
+    "is_fasting_day",
+    "temperature_forecast_c",
+    "precipitation_mm",
+    "lag_1_sales",
+    "lag_7_sales",
+    "same_weekday_last_week",
+    "rolling_7_service_avg",
+    "rolling_14_service_avg"
+  ],
+  "target": "quantity_sold",
+  "validation_metrics": {
+    "name": "RandomForest",
+    "MAE": 86.2782,
+    "RMSE": 116.3378,
+    "R2": 0.5682
+  },
+  "baseline_test_metrics": {
+    "name": "Historical Baseline (TEST)",
+    "MAE": 115.9332,
+    "RMSE": 147.6763,
+    "R2": 0.6815
+  },
+  "test_metrics": {
+    "name": "RandomForest (TEST)",
+    "MAE": 137.1595,
+    "RMSE": 175.6746,
+    "R2": 0.5493
+  },
+  "overall_test_bias": -5.491350685567729,
+  "per_item_test_error_analysis": {
+    "Beef Rendang": {
+      "MAE": 31.352,
+      "RMSE": 31.352,
+      "Bias": 31.352
+    },
+    "Cendol": {
+      "MAE": 125.739,
+      "RMSE": 137.417,
+      "Bias": 125.739
+    },
+    "Chicken Chop": {
+      "MAE": 101.289,
+      "RMSE": 116.433,
+      "Bias": -45.75
+    },
+    "Iced Lemon Tea": {
+      "MAE": 90.678,
+      "RMSE": 90.69,
+      "Bias": -90.678
+    },
+    "Kaya Toast Set": {
+      "MAE": 301.194,
+      "RMSE": 301.194,
+      "Bias": -301.194
+    },
+    "Mushroom Soup": {
+      "MAE": 89.984,
+      "RMSE": 107.288,
+      "Bias": 75.002
+    },
+    "Nasi Lemak": {
+      "MAE": 144.25,
+      "RMSE": 209.102,
+      "Bias": -56.648
+    },
+    "Spaghetti Carbonara": {
+      "MAE": 128.951,
+      "RMSE": 152.239,
+      "Bias": 16.004
+    },
+    "Teh Tarik": {
+      "MAE": 215.477,
+      "RMSE": 251.262,
+      "Bias": 11.526
+    }
+  },
+  "robustness_analysis": {
+    "weekend": {
+      "0": {
+        "rows": 15,
+        "MAE": 132.4798,
+        "RMSE": 155.9616
+      },
+      "1": {
+        "rows": 16,
+        "MAE": 141.5466,
+        "RMSE": 192.3291
+      }
+    },
+    "holiday": {},
+    "weather": {
+      "Cloudy": {
+        "rows": 10,
+        "MAE": 189.5164,
+        "RMSE": 238.4691
+      },
+      "Rainy": {
+        "rows": 10,
+        "MAE": 135.754,
+        "RMSE": 161.0632
+      },
+      "Sunny": {
+        "rows": 11,
+        "MAE": 90.8399,
+        "RMSE": 108.1328
+      }
+    }
+  },
+  "artifact_path": "artifacts/model_20261216_200648.joblib",
+  "status": "deployed"
+}

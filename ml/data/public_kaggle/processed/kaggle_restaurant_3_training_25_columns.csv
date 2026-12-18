@@ -1,0 +1,209 @@
+service_date,service_period,item_id,item_name,category,unit,day_of_week,day_of_week_num,month,is_weekend,is_holiday,holiday_name,is_fasting_day,special_event,temperature_forecast_c,weather_condition,precipitation_mm,quantity_prepared,quantity_sold,sold_out_flag,lag_1_sales,lag_7_sales,same_weekday_last_week,rolling_7_service_avg,rolling_14_service_avg
+2024-01-05,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Friday,4,1,True,,,,,,Sunny,,,430,,,,,,
+2024-01-10,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Wednesday,2,1,False,,,,,,Sunny,,,347,,430.0,,,430.0,430.0
+2024-01-31,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Wednesday,2,1,False,,,,,,Cloudy,,,248,,347.0,,,388.5,388.5
+2024-02-03,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Saturday,5,2,True,,,,,,Sunny,,,444,,248.0,,,341.6666666666667,341.6666666666667
+2024-02-08,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Thursday,3,2,False,,,,,,Rainy,,,462,,444.0,,,367.25,367.25
+2024-02-12,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Monday,0,2,False,,,,,,Cloudy,,,507,,462.0,,,386.2,386.2
+2024-02-26,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Monday,0,2,False,,,,,,Sunny,,,385,,507.0,,,406.3333333333333,406.3333333333333
+2024-03-01,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Friday,4,3,True,,,,,,Sunny,,,311,,385.0,430.0,,403.2857142857143,403.2857142857143
+2024-03-24,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Sunday,6,3,True,,,,,,Sunny,,,426,,311.0,347.0,,386.2857142857143,391.75
+2024-04-24,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Wednesday,2,4,False,,,,,,Sunny,,,237,,426.0,248.0,,397.57142857142856,395.55555555555554
+2024-05-26,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Sunday,6,5,True,,,,,,Sunny,,,499,,237.0,444.0,,396.0,379.7
+2024-07-11,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Thursday,3,7,False,,,,,,Cloudy,,,237,,499.0,462.0,,403.85714285714283,390.54545454545456
+2024-07-23,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Tuesday,1,7,False,,,,,,Sunny,,,479,,237.0,507.0,,371.7142857142857,377.75
+2024-08-11,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Sunday,6,8,True,,,,,,Rainy,,,506,,479.0,385.0,,367.7142857142857,385.53846153846155
+2024-09-05,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Thursday,3,9,False,,,,,,Sunny,,,347,,506.0,311.0,,385.0,394.14285714285717
+2024-09-26,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Thursday,3,9,False,,,,,,Sunny,,,346,,347.0,426.0,,390.14285714285717,388.2142857142857
+2024-10-08,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Tuesday,1,10,False,,,,Special Event,,Rainy,,,458,,346.0,237.0,,378.7142857142857,388.14285714285717
+2024-10-14,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Monday,0,10,False,,,,,,Sunny,,,390,,458.0,499.0,,410.2857142857143,403.14285714285717
+2024-10-28,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Monday,0,10,False,,,,,,Rainy,,,342,,390.0,237.0,,394.7142857142857,399.2857142857143
+2024-11-25,Breakfast,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Monday,0,11,False,,,,,,Rainy,,,649,,342.0,479.0,,409.7142857142857,390.7142857142857
+2024-05-15,Breakfast,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Wednesday,2,5,False,,,,,,Sunny,,,691,,,,,,
+2024-06-07,Breakfast,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,6,True,,,,,,Rainy,,,341,,691.0,,,691.0,691.0
+2024-08-06,Breakfast,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Tuesday,1,8,False,,,,,,Sunny,,,300,,341.0,,,516.0,516.0
+2024-10-17,Breakfast,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Thursday,3,10,False,,,,Special Event,,Sunny,,,312,,300.0,,,444.0,444.0
+2024-04-14,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Sunday,6,4,True,,,,,,Cloudy,,,624,,,,,,
+2024-06-04,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Tuesday,1,6,False,,,,,,Sunny,,,28,,624.0,,,624.0,624.0
+2024-07-19,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,7,True,,,,,,Sunny,,,239,,28.0,,,326.0,326.0
+2024-08-09,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,8,True,,,,,,Cloudy,,,201,,239.0,,,297.0,297.0
+2024-09-02,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Monday,0,9,False,,,,,,Sunny,,,152,,201.0,,,273.0,273.0
+2024-11-14,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Thursday,3,11,False,,,,,,Sunny,,,324,,152.0,,,248.8,248.8
+2024-12-29,Dinner,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Sunday,6,12,True,,,,,,Cloudy,,,380,,324.0,,,261.3333333333333,261.3333333333333
+2024-01-01,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Monday,0,1,False,,,,,,Sunny,,,714,,,,,,
+2024-01-19,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,1,True,,,,,,Sunny,,,21,,714.0,,,714.0,714.0
+2024-02-04,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Sunday,6,2,True,,,,,,Sunny,,,494,,21.0,,,367.5,367.5
+2024-02-09,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,2,True,,,,,,Sunny,,,166,,494.0,,,409.6666666666667,409.6666666666667
+2024-04-30,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Tuesday,1,4,False,,,,,,Sunny,,,656,,166.0,,,348.75,348.75
+2024-07-28,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Sunday,6,7,True,,,,,,Sunny,,,554,,656.0,,,410.2,410.2
+2024-08-12,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Monday,0,8,False,,,,,,Cloudy,,,214,,554.0,,,434.1666666666667,434.1666666666667
+2024-08-19,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Monday,0,8,False,,,,,,Cloudy,,,238,,214.0,714.0,214.0,402.7142857142857,402.7142857142857
+2024-08-23,Lunch,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Friday,4,8,True,,,,,,Rainy,,,176,,238.0,21.0,,334.7142857142857,382.125
+2024-03-23,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Saturday,5,3,True,,,,,,Rainy,,,626,,,,,,
+2024-04-08,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Monday,0,4,False,,,,,,Rainy,,,468,,626.0,,,626.0,626.0
+2024-05-28,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Tuesday,1,5,False,,,,,,Cloudy,,,398,,468.0,,,547.0,547.0
+2024-06-13,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Thursday,3,6,False,,,,,,Sunny,,,695,,398.0,,,497.3333333333333,497.3333333333333
+2024-06-19,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Wednesday,2,6,False,,,,,,Sunny,,,1135,,695.0,,,546.75,546.75
+2024-06-26,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Wednesday,2,6,False,,,,,,Cloudy,,,402,,1135.0,,1135.0,664.4,664.4
+2024-09-27,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Friday,4,9,True,,,,,,Sunny,,,1135,,402.0,,,620.6666666666666,620.6666666666666
+2024-11-22,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Friday,4,11,True,,,,,,Rainy,,,485,,1135.0,626.0,,694.1428571428571,694.1428571428571
+2024-12-01,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Sunday,6,12,True,,,,,,Cloudy,,,1135,,485.0,468.0,,674.0,668.0
+2024-12-31,Breakfast,KAG_DRNK_002,Teh Tarik,Drinks,glass,Tuesday,1,12,False,,,,,,Cloudy,,,422,,1135.0,398.0,,769.2857142857143,719.8888888888889
+2024-01-15,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Monday,0,1,False,,,,,,Sunny,,,662,,,,,,
+2024-06-01,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Saturday,5,6,True,,,,,,Cloudy,,,339,,662.0,,,662.0,662.0
+2024-07-05,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Friday,4,7,True,,,,,,Sunny,,,232,,339.0,,,500.5,500.5
+2024-08-21,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Wednesday,2,8,False,,,,,,Sunny,,,976,,232.0,,,411.0,411.0
+2024-09-02,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Monday,0,9,False,,,,,,Sunny,,,424,,976.0,,,552.25,552.25
+2024-09-21,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Saturday,5,9,True,,,,,,Rainy,,,722,,424.0,,,526.6,526.6
+2024-10-04,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Friday,4,10,True,,,,,,Sunny,,,530,,722.0,,,559.1666666666666,559.1666666666666
+2024-11-07,Dinner,KAG_DRNK_002,Teh Tarik,Drinks,glass,Thursday,3,11,False,,,,,,Cloudy,,,397,,530.0,662.0,,555.0,555.0
+2024-01-31,Lunch,KAG_DRNK_002,Teh Tarik,Drinks,glass,Wednesday,2,1,False,,,,,,Cloudy,,,520,,,,,,
+2024-06-09,Lunch,KAG_DRNK_002,Teh Tarik,Drinks,glass,Sunday,6,6,True,,,,,,Sunny,,,1451,,520.0,,,520.0,520.0
+2024-11-04,Lunch,KAG_DRNK_002,Teh Tarik,Drinks,glass,Monday,0,11,False,,,,,,Cloudy,,,485,,1451.0,,,985.5,985.5
+2024-11-18,Lunch,KAG_DRNK_002,Teh Tarik,Drinks,glass,Monday,0,11,False,,,,,,Sunny,,,750,,485.0,,,818.6666666666666,818.6666666666666
+2024-11-19,Lunch,KAG_DRNK_002,Teh Tarik,Drinks,glass,Tuesday,1,11,False,,,,,,Sunny,,,552,,750.0,,,801.5,801.5
+2024-01-02,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Tuesday,1,1,False,,,,,,Cloudy,,,236,,,,,,
+2024-01-25,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Thursday,3,1,False,,,,,,Rainy,,,296,,236.0,,,236.0,236.0
+2024-02-22,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Thursday,3,2,False,,,,,,Sunny,,,92,,296.0,,,266.0,266.0
+2024-04-14,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Sunday,6,4,True,,,,,,Sunny,,,0,,92.0,,,208.0,208.0
+2024-04-18,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Thursday,3,4,False,,,,Special Event,,Sunny,,,180,,0.0,,,156.0,156.0
+2024-04-22,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Monday,0,4,False,,,,Special Event,,Cloudy,,,130,,180.0,,,160.8,160.8
+2024-04-28,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Sunday,6,4,True,,,,,,Cloudy,,,123,,130.0,,,155.66666666666666,155.66666666666666
+2024-08-26,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Monday,0,8,False,,,,,,Cloudy,,,69,,123.0,236.0,,151.0,151.0
+2024-10-29,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Tuesday,1,10,False,,,,,,Sunny,,,39,,69.0,296.0,,127.14285714285714,140.75
+2024-11-01,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Friday,4,11,True,,,,,,Rainy,,,84,,39.0,92.0,,90.42857142857143,129.44444444444446
+2024-11-26,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Tuesday,1,11,False,,,,,,Cloudy,,,211,,84.0,0.0,,89.28571428571429,124.9
+2024-12-08,Dinner,KAG_MODN_001,Chicken Chop,Modern,portion,Sunday,6,12,True,,,,,,Sunny,,,31,,211.0,180.0,,119.42857142857143,132.72727272727272
+2024-01-23,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Tuesday,1,1,False,,,,,,Rainy,,,82,,,,,,
+2024-01-24,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Wednesday,2,1,False,,,,,,Sunny,,,260,,82.0,,,82.0,82.0
+2024-05-11,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Saturday,5,5,True,,,,,,Rainy,,,224,,260.0,,,171.0,171.0
+2024-05-27,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Monday,0,5,False,,,,,,Rainy,,,206,,224.0,,,188.66666666666666,188.66666666666666
+2024-07-12,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Friday,4,7,True,,,,,,Sunny,,,62,,206.0,,,193.0,193.0
+2024-09-05,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Thursday,3,9,False,,,,,,Rainy,,,157,,62.0,,,166.8,166.8
+2024-09-25,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Wednesday,2,9,False,,,,,,Sunny,,,118,,157.0,,,165.16666666666666,165.16666666666666
+2024-10-28,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Monday,0,10,False,,,,,,Sunny,,,59,,118.0,82.0,,158.42857142857142,158.42857142857142
+2024-11-06,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Wednesday,2,11,False,,,,,,Sunny,,,141,,59.0,260.0,,155.14285714285714,146.0
+2024-11-16,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Saturday,5,11,True,,,,,,Rainy,,,263,,141.0,224.0,,138.14285714285714,145.44444444444446
+2024-12-12,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Thursday,3,12,False,,,,,,Sunny,,,326,,263.0,206.0,,143.71428571428572,157.2
+2024-12-27,Lunch,KAG_MODN_001,Chicken Chop,Modern,portion,Friday,4,12,True,,,,,,Sunny,,,78,,326.0,62.0,,160.85714285714286,172.54545454545453
+2024-02-27,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Tuesday,1,2,False,,,,,,Sunny,,,0,,,,,,
+2024-03-19,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Tuesday,1,3,False,,,,Special Event,,Sunny,,,227,,0.0,,,0.0,0.0
+2024-06-09,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Sunday,6,6,True,,,,,,Cloudy,,,23,,227.0,,,113.5,113.5
+2024-07-27,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Saturday,5,7,True,,,,,,Rainy,,,177,,23.0,,,83.33333333333333,83.33333333333333
+2024-10-03,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Thursday,3,10,False,,,,,,Rainy,,,0,,177.0,,,106.75,106.75
+2024-12-16,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Monday,0,12,False,,,,,,Cloudy,,,75,,0.0,,,85.4,85.4
+2024-12-22,Dinner,KAG_MODN_002,Mushroom Soup,Modern,portion,Sunday,6,12,True,,,,,,Cloudy,,,0,,75.0,,,83.66666666666667,83.66666666666667
+2024-01-02,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Tuesday,1,1,False,,,,,,Sunny,,,20,,,,,,
+2024-01-23,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Tuesday,1,1,False,,,,,,Sunny,,,62,,20.0,,,20.0,20.0
+2024-01-28,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Sunday,6,1,True,,,,,,Rainy,,,108,,62.0,,,41.0,41.0
+2024-04-10,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Wednesday,2,4,False,,,,,,Cloudy,,,250,,108.0,,,63.333333333333336,63.333333333333336
+2024-04-19,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Friday,4,4,True,,,,,,Rainy,,,0,,250.0,,,110.0,110.0
+2024-05-08,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Wednesday,2,5,False,,,,,,Sunny,,,82,,0.0,,,88.0,88.0
+2024-05-24,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Friday,4,5,True,,,,,,Sunny,,,92,,82.0,,,87.0,87.0
+2024-06-10,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Monday,0,6,False,,,,,,Sunny,,,227,,92.0,20.0,,87.71428571428571,87.71428571428571
+2024-06-22,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Saturday,5,6,True,,,,,,Cloudy,,,237,,227.0,62.0,,117.28571428571429,105.125
+2024-08-15,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Thursday,3,8,False,,,,,,Cloudy,,,207,,237.0,108.0,,142.28571428571428,119.77777777777777
+2024-10-12,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Saturday,5,10,True,,,,,,Sunny,,,280,,207.0,250.0,,156.42857142857142,128.5
+2024-10-28,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Monday,0,10,False,,,,,,Rainy,,,0,,280.0,0.0,,160.71428571428572,142.27272727272728
+2024-12-07,Lunch,KAG_MODN_002,Mushroom Soup,Modern,portion,Saturday,5,12,True,,,,,,Rainy,,,170,,0.0,82.0,,160.71428571428572,130.41666666666666
+2024-01-02,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,1,1,False,,,,,,Sunny,,,12,,,,,,
+2024-03-29,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,3,True,,,,,,Sunny,,,164,,12.0,,,12.0,12.0
+2024-04-02,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,1,4,False,,,,,,Cloudy,,,186,,164.0,,,88.0,88.0
+2024-04-06,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,4,True,,,,,,Cloudy,,,307,,186.0,,,120.66666666666667,120.66666666666667
+2024-05-06,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Monday,0,5,False,,,,,,Cloudy,,,125,,307.0,,,167.25,167.25
+2024-05-12,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Sunday,6,5,True,,,,,,Sunny,,,252,,125.0,,,158.8,158.8
+2024-05-29,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Wednesday,2,5,False,,,,,,Cloudy,,,297,,252.0,,,174.33333333333334,174.33333333333334
+2024-06-05,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Wednesday,2,6,False,,,,,,Rainy,,,57,,297.0,12.0,297.0,191.85714285714286,191.85714285714286
+2024-07-23,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,1,7,False,,,,,,Sunny,,,0,,57.0,164.0,,198.28571428571428,175.0
+2024-08-08,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Thursday,3,8,False,,,,,,Cloudy,,,243,,0.0,186.0,,174.85714285714286,155.55555555555554
+2024-08-12,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Monday,0,8,False,,,,,,Rainy,,,46,,243.0,307.0,,183.0,164.3
+2024-09-14,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,9,True,,,,,,Sunny,,,46,,46.0,125.0,,145.71428571428572,153.54545454545453
+2024-09-21,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,9,True,,,,,,Cloudy,,,155,,46.0,252.0,46.0,134.42857142857142,144.58333333333334
+2024-09-27,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,9,True,,,,,,Sunny,,,113,,155.0,297.0,,120.57142857142857,145.3846153846154
+2024-11-02,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,11,True,,,,,,Cloudy,,,148,,113.0,57.0,,94.28571428571429,143.07142857142858
+2024-11-13,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Wednesday,2,11,False,,,,,,Sunny,,,15,,148.0,0.0,,107.28571428571429,152.78571428571428
+2024-11-22,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,11,True,,,,,,Rainy,,,0,,15.0,243.0,,109.42857142857143,142.14285714285714
+2024-11-29,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,11,True,,,,Special Event,,Sunny,,,121,,0.0,46.0,0.0,74.71428571428571,128.85714285714286
+2025-01-01,Dinner,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Wednesday,2,1,False,,,,,,Rainy,,,364,,121.0,46.0,,85.42857142857143,115.57142857142857
+2024-01-01,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Monday,0,1,False,,,,,,Rainy,,,237,,,,,,
+2024-01-13,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,1,True,,,,,,Cloudy,,,83,,237.0,,,237.0,237.0
+2024-01-19,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,1,True,,,,,,Cloudy,,,160,,83.0,,,160.0,160.0
+2024-02-13,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,1,2,False,,,,,,Sunny,,,50,,160.0,,,160.0,160.0
+2024-03-09,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,3,True,,,,,,Cloudy,,,281,,50.0,,,132.5,132.5
+2024-08-19,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Monday,0,8,False,,,,,,Cloudy,,,75,,281.0,,,162.2,162.2
+2024-08-27,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,1,8,False,,,,,,Sunny,,,150,,75.0,,,147.66666666666666,147.66666666666666
+2024-10-12,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,10,True,,,,,,Sunny,,,255,,150.0,237.0,,148.0,148.0
+2024-10-14,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Monday,0,10,False,,,,,,Sunny,,,201,,255.0,83.0,,150.57142857142858,161.375
+2024-10-18,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Friday,4,10,True,,,,,,Sunny,,,124,,201.0,160.0,,167.42857142857142,165.77777777777777
+2024-11-23,Lunch,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Saturday,5,11,True,,,,,,Cloudy,,,8,,124.0,50.0,,162.28571428571428,161.6
+2024-01-11,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Thursday,3,1,False,,,,,,Rainy,,,75,,,,,,
+2024-02-05,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Monday,0,2,False,,,,Special Event,,Sunny,,,99,,75.0,,,75.0,75.0
+2024-02-10,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Saturday,5,2,True,,,,,,Rainy,,,21,,99.0,,,87.0,87.0
+2024-02-11,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Sunday,6,2,True,,,,,,Sunny,,,0,,21.0,,,65.0,65.0
+2024-03-09,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Saturday,5,3,True,,,,Special Event,,Sunny,,,0,,0.0,,,48.75,48.75
+2024-03-22,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Friday,4,3,True,,,,,,Sunny,,,0,,0.0,,,39.0,39.0
+2024-04-26,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Friday,4,4,True,,,,,,Sunny,,,142,,0.0,,,32.5,32.5
+2024-05-15,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Wednesday,2,5,False,,,,,,Cloudy,,,240,,142.0,75.0,,48.142857142857146,48.142857142857146
+2024-05-17,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Friday,4,5,True,,,,,,Cloudy,,,189,,240.0,99.0,,71.71428571428571,72.125
+2024-06-09,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Sunday,6,6,True,,,,,,Sunny,,,131,,189.0,21.0,,84.57142857142857,85.11111111111111
+2024-07-28,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Sunday,6,7,True,,,,,,Cloudy,,,83,,131.0,0.0,,100.28571428571429,89.7
+2024-08-12,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Monday,0,8,False,,,,,,Sunny,,,0,,83.0,0.0,,112.14285714285714,89.0909090909091
+2024-09-06,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Friday,4,9,True,,,,,,Cloudy,,,224,,0.0,0.0,,112.14285714285714,81.66666666666667
+2024-09-30,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Monday,0,9,False,,,,,,Sunny,,,50,,224.0,142.0,,144.14285714285714,92.61538461538461
+2024-10-01,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Tuesday,1,10,False,,,,,,Cloudy,,,137,,50.0,240.0,,131.0,89.57142857142857
+2024-10-11,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Friday,4,10,True,,,,,,Cloudy,,,123,,137.0,189.0,,116.28571428571429,94.0
+2025-01-01,Dinner,KAG_TRAD_001,Beef Rendang,Traditional,portion,Wednesday,2,1,False,,,,,,Rainy,,,60,,123.0,131.0,,106.85714285714286,95.71428571428571
+2024-01-10,Lunch,KAG_TRAD_001,Beef Rendang,Traditional,portion,Wednesday,2,1,False,,,,,,Rainy,,,135,,,,,,
+2024-05-21,Lunch,KAG_TRAD_001,Beef Rendang,Traditional,portion,Tuesday,1,5,False,,,,,,Sunny,,,0,,135.0,,,135.0,135.0
+2024-08-28,Lunch,KAG_TRAD_001,Beef Rendang,Traditional,portion,Wednesday,2,8,False,,,,,,Sunny,,,0,,0.0,,,67.5,67.5
+2024-11-05,Lunch,KAG_TRAD_001,Beef Rendang,Traditional,portion,Tuesday,1,11,False,,,,,,Cloudy,,,82,,0.0,,,45.0,45.0
+2024-11-10,Lunch,KAG_TRAD_001,Beef Rendang,Traditional,portion,Sunday,6,11,True,,,,,,Cloudy,,,114,,82.0,,,54.25,54.25
+2024-01-20,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Saturday,5,1,True,,,,,,Rainy,,,635,,,,,,
+2024-01-30,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Tuesday,1,1,False,,,,Special Event,,Sunny,,,409,,635.0,,,635.0,635.0
+2024-02-08,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,2,False,,,,,,Sunny,,,132,,409.0,,,522.0,522.0
+2024-02-14,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Wednesday,2,2,False,,,,,,Rainy,,,45,,132.0,,,392.0,392.0
+2024-04-02,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Tuesday,1,4,False,,,,,,Sunny,,,154,,45.0,,,305.25,305.25
+2024-04-20,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Saturday,5,4,True,,,,,,Sunny,,,380,,154.0,,,275.0,275.0
+2024-05-12,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Sunday,6,5,True,,,,,,Cloudy,,,326,,380.0,,,292.5,292.5
+2024-06-21,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Friday,4,6,True,,,,,,Cloudy,,,207,,326.0,635.0,,297.2857142857143,297.2857142857143
+2024-09-10,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Tuesday,1,9,False,,,,,,Cloudy,,,416,,207.0,409.0,,236.14285714285714,286.0
+2024-09-23,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Monday,0,9,False,,,,Special Event,,Sunny,,,110,,416.0,132.0,,237.14285714285714,300.44444444444446
+2024-09-25,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Wednesday,2,9,False,,,,,,Rainy,,,446,,110.0,45.0,,234.0,281.4
+2024-10-08,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Tuesday,1,10,False,,,,,,Sunny,,,0,,446.0,154.0,,291.2857142857143,296.3636363636364
+2024-10-28,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Monday,0,10,False,,,,,,Sunny,,,137,,0.0,380.0,,269.2857142857143,271.6666666666667
+2024-11-14,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,11,False,,,,,,Sunny,,,99,,137.0,326.0,,234.57142857142858,261.3076923076923
+2024-12-18,Dinner,KAG_TRAD_002,Cendol,Traditional,glass,Wednesday,2,12,False,,,,,,Rainy,,,76,,99.0,207.0,,202.14285714285714,249.71428571428572
+2024-05-16,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,5,False,,,,Special Event,,Sunny,,,731,,,,,,
+2024-06-18,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Tuesday,1,6,False,,,,,,Sunny,,,299,,731.0,,,731.0,731.0
+2024-08-09,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Friday,4,8,True,,,,,,Cloudy,,,297,,299.0,,,515.0,515.0
+2024-08-15,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,8,False,,,,,,Sunny,,,302,,297.0,,,442.3333333333333,442.3333333333333
+2024-08-22,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,8,False,,,,,,Sunny,,,144,,302.0,,302.0,407.25,407.25
+2024-09-20,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Friday,4,9,True,,,,Special Event,,Sunny,,,343,,144.0,,,354.6,354.6
+2024-10-02,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Wednesday,2,10,False,,,,,,Sunny,,,364,,343.0,,,352.6666666666667,352.6666666666667
+2024-11-02,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Saturday,5,11,True,,,,,,Rainy,,,696,,364.0,731.0,,354.2857142857143,354.2857142857143
+2024-12-05,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Thursday,3,12,False,,,,,,Rainy,,,94,,696.0,299.0,,349.2857142857143,397.0
+2025-01-01,Lunch,KAG_TRAD_002,Cendol,Traditional,glass,Wednesday,2,1,False,,,,,,Sunny,,,242,,94.0,297.0,,320.0,363.3333333333333
+2024-02-04,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,6,2,True,,,,,,Sunny,,,393,,,,,,
+2024-03-25,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Monday,0,3,False,,,,,,Rainy,,,276,,393.0,,,393.0,393.0
+2024-04-30,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Tuesday,1,4,False,,,,,,Rainy,,,657,,276.0,,,334.5,334.5
+2024-05-02,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Thursday,3,5,False,,,,,,Sunny,,,453,,657.0,,,442.0,442.0
+2024-07-15,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Monday,0,7,False,,,,,,Sunny,,,361,,453.0,,,444.75,444.75
+2024-07-28,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,6,7,True,,,,,,Sunny,,,440,,361.0,,,428.0,428.0
+2024-08-29,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Thursday,3,8,False,,,,,,Cloudy,,,506,,440.0,,,430.0,430.0
+2024-11-12,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Tuesday,1,11,False,,,,,,Sunny,,,336,,506.0,393.0,,440.85714285714283,440.85714285714283
+2024-11-22,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Friday,4,11,True,,,,,,Sunny,,,175,,336.0,276.0,,432.7142857142857,427.75
+2024-12-07,Breakfast,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Saturday,5,12,True,,,,,,Sunny,,,412,,175.0,657.0,,418.2857142857143,399.6666666666667
+2024-01-11,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Thursday,3,1,False,,,,,,Sunny,,,214,,,,,,
+2024-01-13,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Saturday,5,1,True,,,,,,Sunny,,,502,,214.0,,,214.0,214.0
+2024-03-21,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Thursday,3,3,False,,,,,,Sunny,,,262,,502.0,,,358.0,358.0
+2024-03-26,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Tuesday,1,3,False,,,,,,Sunny,,,175,,262.0,,,326.0,326.0
+2024-03-27,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Wednesday,2,3,False,,,,,,Sunny,,,246,,175.0,,,288.25,288.25
+2024-06-10,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Monday,0,6,False,,,,,,Sunny,,,121,,246.0,,,279.8,279.8
+2024-07-07,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,6,7,True,,,,,,Sunny,,,368,,121.0,,,253.33333333333334,253.33333333333334
+2024-08-06,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Tuesday,1,8,False,,,,,,Rainy,,,104,,368.0,214.0,,269.7142857142857,269.7142857142857
+2024-08-31,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Saturday,5,8,True,,,,,,Sunny,,,408,,104.0,502.0,,254.0,249.0
+2024-10-17,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Thursday,3,10,False,,,,,,Rainy,,,192,,408.0,262.0,,240.57142857142858,266.6666666666667
+2024-11-22,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Friday,4,11,True,,,,,,Cloudy,,,149,,192.0,175.0,,230.57142857142858,259.2
+2024-12-02,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Monday,0,12,False,,,,,,Rainy,,,294,,149.0,246.0,,226.85714285714286,249.1818181818182
+2024-12-15,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,6,12,True,,,,,,Cloudy,,,769,,294.0,121.0,,233.71428571428572,252.91666666666666
+2024-12-22,Lunch,KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,6,12,True,,,,,,Cloudy,,,430,,769.0,368.0,769.0,326.2857142857143,292.61538461538464

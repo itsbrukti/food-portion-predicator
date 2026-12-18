@@ -1,0 +1,10 @@
+item_id,item_name,category,unit,restaurant_id
+KAG_TRAD_001,Beef Rendang,Traditional,portion,3
+KAG_TRAD_002,Cendol,Traditional,glass,3
+KAG_TRAD_003,Nasi Lemak,Traditional,portion,3
+KAG_MODN_001,Chicken Chop,Modern,portion,3
+KAG_MODN_002,Mushroom Soup,Modern,portion,3
+KAG_MODN_003,Spaghetti Carbonara,Modern,portion,3
+KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,3
+KAG_DRNK_002,Teh Tarik,Drinks,glass,3
+KAG_BREK_001,Kaya Toast Set,Breakfast,portion,3

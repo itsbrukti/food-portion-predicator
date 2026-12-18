@@ -1,0 +1,6 @@
+{
+    "model_file": "kaggle_sales_model_20261216_041743.joblib",
+    "report_file": "ml\\reports\\kaggle\\kaggle_sales_report_20261216_041743.json",
+    "model_type": "sales_demand",
+    "created_at": "2026-12-16T04:17:43.666744"
+}
