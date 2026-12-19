@@ -9,19 +9,32 @@ export function AuthProvider({ children }) {
   })
   const [loading, setLoading] = useState(false)
 
-  const login = async (username, password) => {
-    const form = new FormData()
-    form.append('username', username)
-    form.append('password', password)
-    const { data } = await api.post('/auth/login', form, {
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-    })
-    localStorage.setItem('token', data.access_token)
-    const me = { username, role: data.user_role }
-    localStorage.setItem('user', JSON.stringify(me))
-    setUser(me)
-    return me
+ 
+
+const login = async (username, password) => {
+  const form = new URLSearchParams()
+  form.append('username', username)
+  form.append('password', password)
+
+  const { data } = await api.post('/auth/login', form, {
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded'
+    }
+  })
+
+  localStorage.setItem('token', data.access_token)
+
+  const me = {
+    username,
+    role: data.user_role
   }
+
+  localStorage.setItem('user', JSON.stringify(me))
+  setUser(me)
+
+  return me
+}
+
 
   const refreshUser = (nextUser) => {
     localStorage.setItem('user', JSON.stringify(nextUser))
