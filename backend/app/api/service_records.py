@@ -9,7 +9,7 @@ to the exact item in a saved prediction.
 from typing import List, Optional
 from datetime import date
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError
 
@@ -27,6 +27,7 @@ from ..models.schemas import (
     ServiceRecordResponse,
 )
 from ..services.auth_service import get_current_user
+from ..services.automatic_retraining import automatic_retraining
 
 
 router = APIRouter(
@@ -38,6 +39,7 @@ router = APIRouter(
 @router.post("", status_code=201)
 def save_service_records(
     payload: ServiceRecordCreate,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db),
     _u: User = Depends(get_current_user),
 ):
@@ -177,7 +179,7 @@ def save_service_records(
             saved_records.append(record)
 
         db.commit()
-
+        background_tasks.add_task(automatic_retraining)
         return {
             "status": "ok",
             "message": "Actual sales saved and linked to the selected prediction",
