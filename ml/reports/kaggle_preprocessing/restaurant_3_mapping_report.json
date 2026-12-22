@@ -1,0 +1,8 @@
+{
+    "restaurant_id": 3,
+    "records": 208,
+    "unique_dishes": 9,
+    "unique_item_ids": 9,
+    "validation": "PASSED",
+    "original_dataset_modified": false
+}

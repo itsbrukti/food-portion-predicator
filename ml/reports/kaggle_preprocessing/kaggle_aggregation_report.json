@@ -1,0 +1,21 @@
+{
+    "input_file": "ml\\data\\public_kaggle\\processed\\kaggle_cleaned_record_level.csv",
+    "output_file": "ml\\data\\public_kaggle\\processed\\kaggle_daily_aggregated.csv",
+    "aggregation_keys": [
+        "date",
+        "restaurant_id",
+        "menu_item_name",
+        "meal_type"
+    ],
+    "original_rows": 10000,
+    "aggregated_rows": 9611,
+    "groups_reduced": 389,
+    "zero_sales_groups": 464,
+    "positive_sales_groups": 9147,
+    "groups_using_unweighted_price_fallback": 464,
+    "high_sales_groups_flagged": 371,
+    "aggregation_assumption": "Repeated records within the same date, restaurant, menu item and meal period are treated as separate sales observations. Their quantities are summed. This assumption requires source semantics confirmation.",
+    "original_cleaned_dataset_modified": false,
+    "existing_ethiopian_training_dataset_modified": false,
+    "existing_model_integrated": false
+}

@@ -1,0 +1,86 @@
+{
+    "project": "Smart Food Preparation Prediction System",
+    "model_type": "Kaggle sales-demand regression",
+    "prediction_target": "quantity_sold",
+    "source": "Restaurant Sales Report 2024-2025",
+    "source_url": "https://www.kaggle.com/datasets/alexandchen/restaurant-sales-report-2024-2025",
+    "license": "CC BY-SA 4.0",
+    "is_synthetic": true,
+    "source_id": 1,
+    "total_records": 208,
+    "unique_dishes": 9,
+    "total_quantity_sold": 57027.0,
+    "preparation_quantity_available": false,
+    "features": {
+        "categorical": [
+            "item_id",
+            "item_name",
+            "category",
+            "unit",
+            "service_period",
+            "day_of_week",
+            "weather_condition",
+            "holiday_name",
+            "special_event"
+        ],
+        "numeric": [
+            "day_of_week_num",
+            "month",
+            "is_weekend",
+            "lag_1_sales",
+            "lag_7_sales",
+            "same_weekday_last_week",
+            "rolling_7_service_avg",
+            "rolling_14_service_avg"
+        ]
+    },
+    "split": {
+        "training_records": 142,
+        "validation_records": 34,
+        "testing_records": 32
+    },
+    "best_model": "RandomForest",
+    "validation_results": [
+        {
+            "name": "LinearRegression",
+            "MAE": 104.693,
+            "RMSE": 149.6526,
+            "R2": 0.5735
+        },
+        {
+            "name": "DecisionTree",
+            "MAE": 101.5706,
+            "RMSE": 163.3544,
+            "R2": 0.4919
+        },
+        {
+            "name": "RandomForest",
+            "MAE": 86.1008,
+            "RMSE": 135.323,
+            "R2": 0.6513
+        },
+        {
+            "name": "GradientBoosting",
+            "MAE": 88.6783,
+            "RMSE": 154.4331,
+            "R2": 0.5459
+        }
+    ],
+    "test_results": {
+        "model": {
+            "name": "RandomForest (TEST)",
+            "MAE": 126.6604,
+            "RMSE": 183.6792,
+            "R2": 0.509
+        },
+        "historical_baseline": {
+            "name": "Historical Baseline",
+            "MAE": 128.9983,
+            "RMSE": 158.7237,
+            "R2": 0.6333
+        },
+        "prediction_bias": -18.8156
+    },
+    "model_file": "kaggle_sales_model_20261216_041743.joblib",
+    "created_at": "2026-12-16T04:17:43.666744"
+}

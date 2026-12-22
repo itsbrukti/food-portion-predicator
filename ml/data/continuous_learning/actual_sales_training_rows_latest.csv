@@ -1,0 +1,90 @@
+item_id,item_name,category,unit,day_of_week,weather_condition,day_of_week_num,month,is_weekend,is_holiday,is_fasting_day,temperature_forecast_c,precipitation_mm,lag_1_sales,lag_7_sales,same_weekday_last_week,rolling_7_service_avg,rolling_14_service_avg,quantity_sold,service_date,source_record_id,sold_out_flag,training_source
+BREK_001,Eggs & Toast,Breakfast,portion,Friday,Unknown,4,11,0,0,1,,0.0,,,,,,42.0,2026-11-27,1,True,verified_actual_sales
+BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,Friday,Cloudy,4,11,0,0,1,18.6,0.0,,,,,,40.0,2026-11-27,98,False,verified_actual_sales
+BREK_002,Pancakes,Breakfast,portion,Friday,Cloudy,4,11,0,0,1,18.6,0.0,,,,,,42.0,2026-11-27,99,False,verified_actual_sales
+BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,Saturday,Cloudy,5,11,1,0,0,18.9,0.0,40.0,,,40.0,40.0,40.0,2026-11-28,122,False,verified_actual_sales
+BREK_002,Pancakes,Breakfast,portion,Saturday,Cloudy,5,11,1,0,0,18.9,0.0,42.0,,,42.0,42.0,40.0,2026-11-28,123,False,verified_actual_sales
+BREK_001,Eggs & Toast,Breakfast,portion,Saturday,Cloudy,5,11,1,0,0,18.9,0.0,,,,,,40.0,2026-11-28,124,False,verified_actual_sales
+DRNK_004,Soft Drink,Drinks,bottle,Sunday,Unknown,6,11,1,0,0,,0.0,,,,,,40.0,2026-11-29,118,False,verified_actual_sales
+DRNK_003,Fresh Juice,Drinks,glass,Sunday,Unknown,6,11,1,0,0,,0.0,,,,,,40.0,2026-11-29,119,False,verified_actual_sales
+DRNK_002,Ethiopian Coffee,Drinks,cup,Sunday,Unknown,6,11,1,0,0,,0.0,,,,,,50.0,2026-11-29,120,False,verified_actual_sales
+DRNK_001,Tej (Honey Wine),Drinks,glass,Sunday,Unknown,6,11,1,0,0,,0.0,,,,,,40.0,2026-11-29,121,False,verified_actual_sales
+DRNK_001,Tej (Honey Wine),Drinks,glass,Monday,Unknown,0,11,0,0,0,,0.0,40.0,,,40.0,40.0,50.0,2026-11-30,2,True,verified_actual_sales
+MODN_010,French Fries,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,40.0,2026-11-30,49,False,verified_actual_sales
+MODN_009,Caesar Salad,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,50,False,verified_actual_sales
+MODN_008,Grilled Chicken,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,51,False,verified_actual_sales
+MODN_007,Fried Rice,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,52,False,verified_actual_sales
+MODN_006,Pasta Alfredo,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,53,False,verified_actual_sales
+MODN_005,Pasta Bolognese,Modern,portion,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,54,False,verified_actual_sales
+MODN_004,Club Sandwich,Modern,piece,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,55,False,verified_actual_sales
+MODN_003,Beef Burger,Modern,piece,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,34.0,2026-11-30,56,False,verified_actual_sales
+MODN_002,Pizza BBQ Chicken,Modern,piece,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,35.0,2026-11-30,57,False,verified_actual_sales
+MODN_001,Pizza Margherita,Modern,piece,Monday,Mainly Clear,0,11,0,0,0,18.6,0.0,,,,,,36.0,2026-11-30,58,False,verified_actual_sales
+DRNK_004,Soft Drink,Drinks,bottle,Monday,Mainly Clear,0,11,0,1,0,18.6,0.0,40.0,,,40.0,40.0,40.0,2026-11-30,95,False,verified_actual_sales
+DRNK_003,Fresh Juice,Drinks,glass,Monday,Mainly Clear,0,11,0,1,0,18.6,0.0,40.0,,,40.0,40.0,40.0,2026-11-30,96,False,verified_actual_sales
+DRNK_002,Ethiopian Coffee,Drinks,cup,Monday,Mainly Clear,0,11,0,1,0,18.6,0.0,50.0,,,50.0,50.0,40.0,2026-11-30,97,False,verified_actual_sales
+TRAD_015,Vegetarian Combo,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,100,False,verified_actual_sales
+TRAD_014,Lamb Tibs,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,101,False,verified_actual_sales
+TRAD_013,Teff Injera (plain),Traditional,piece,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,102,False,verified_actual_sales
+TRAD_012,Ful (Fava Beans),Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,103,False,verified_actual_sales
+TRAD_011,Chechebsa,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,104,False,verified_actual_sales
+TRAD_010,Kategna,Traditional,piece,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,105,False,verified_actual_sales
+TRAD_009,Beyaynetu (Fasting Platter),Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,49.0,2026-11-30,106,False,verified_actual_sales
+TRAD_008,Alicha Wat (Chicken),Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,107,False,verified_actual_sales
+TRAD_007,Firfir,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,108,False,verified_actual_sales
+TRAD_006,Gomen (Collard Greens),Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,109,False,verified_actual_sales
+TRAD_005,Misir Wat,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,110,False,verified_actual_sales
+TRAD_004,Kitfo,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,50.0,2026-11-30,111,False,verified_actual_sales
+TRAD_003,Tibs (Beef),Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,60.0,2026-11-30,112,False,verified_actual_sales
+TRAD_002,Doro Wat,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,60.0,2026-11-30,113,False,verified_actual_sales
+TRAD_001,Injera with Shiro,Traditional,portion,Monday,Unknown,0,11,0,1,0,,0.0,,,,,,60.0,2026-11-30,114,False,verified_actual_sales
+BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,Monday,Unknown,0,11,0,1,0,,0.0,40.0,,,40.0,40.0,40.0,2026-11-30,115,False,verified_actual_sales
+BREK_002,Pancakes,Breakfast,portion,Monday,Unknown,0,11,0,1,0,,0.0,40.0,,,41.0,41.0,40.0,2026-11-30,116,False,verified_actual_sales
+BREK_001,Eggs & Toast,Breakfast,portion,Monday,Unknown,0,11,0,1,0,,0.0,40.0,,,40.0,40.0,40.0,2026-11-30,117,False,verified_actual_sales
+BREK_001,Eggs & Toast,Breakfast,portion,Wednesday,Unknown,2,12,0,0,1,,0.0,40.0,,,40.0,40.0,35.0,2026-12-16,3,True,verified_actual_sales
+TRAD_001,Injera with Shiro,Traditional,portion,Wednesday,Unknown,2,12,0,0,1,,0.0,60.0,,,60.0,60.0,15.0,2026-12-16,4,False,verified_actual_sales
+TRAD_015,Vegetarian Combo,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,65,False,verified_actual_sales
+TRAD_014,Lamb Tibs,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,30.0,2026-12-16,66,False,verified_actual_sales
+TRAD_013,Teff Injera (plain),Traditional,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,67,False,verified_actual_sales
+TRAD_012,Ful (Fava Beans),Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,68,False,verified_actual_sales
+TRAD_011,Chechebsa,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,30.0,2026-12-16,69,False,verified_actual_sales
+TRAD_010,Kategna,Traditional,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,70,False,verified_actual_sales
+TRAD_009,Beyaynetu (Fasting Platter),Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,49.0,,,49.0,49.0,40.0,2026-12-16,71,False,verified_actual_sales
+TRAD_008,Alicha Wat (Chicken),Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,45.0,2026-12-16,72,False,verified_actual_sales
+TRAD_007,Firfir,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,35.0,2026-12-16,73,False,verified_actual_sales
+TRAD_006,Gomen (Collard Greens),Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,74,False,verified_actual_sales
+TRAD_005,Misir Wat,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,40.0,2026-12-16,75,False,verified_actual_sales
+TRAD_004,Kitfo,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,50.0,,,50.0,50.0,38.0,2026-12-16,76,False,verified_actual_sales
+TRAD_003,Tibs (Beef),Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,60.0,,,60.0,60.0,33.0,2026-12-16,77,False,verified_actual_sales
+TRAD_002,Doro Wat,Traditional,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,60.0,,,60.0,60.0,34.9,2026-12-16,78,False,verified_actual_sales
+MODN_010,French Fries,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.0,40.0,45.0,2026-12-16,79,False,verified_actual_sales
+MODN_009,Caesar Salad,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,38.0,2026-12-16,80,False,verified_actual_sales
+MODN_008,Grilled Chicken,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,37.0,2026-12-16,81,False,verified_actual_sales
+MODN_007,Fried Rice,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,37.0,2026-12-16,82,False,verified_actual_sales
+MODN_006,Pasta Alfredo,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,37.0,2026-12-16,83,False,verified_actual_sales
+MODN_005,Pasta Bolognese,Modern,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,38.0,2026-12-16,84,False,verified_actual_sales
+MODN_004,Club Sandwich,Modern,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,36.0,2026-12-16,85,False,verified_actual_sales
+MODN_003,Beef Burger,Modern,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,34.0,,,34.0,34.0,36.0,2026-12-16,86,False,verified_actual_sales
+MODN_002,Pizza BBQ Chicken,Modern,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,35.0,,,35.0,35.0,38.0,2026-12-16,87,False,verified_actual_sales
+MODN_001,Pizza Margherita,Modern,piece,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,36.0,,,36.0,36.0,37.0,2026-12-16,88,False,verified_actual_sales
+BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.0,40.0,38.0,2026-12-16,89,False,verified_actual_sales
+BREK_002,Pancakes,Breakfast,portion,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.666666666666664,40.666666666666664,35.0,2026-12-16,90,False,verified_actual_sales
+DRNK_004,Soft Drink,Drinks,bottle,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.0,40.0,40.0,2026-12-16,91,False,verified_actual_sales
+DRNK_003,Fresh Juice,Drinks,glass,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.0,40.0,35.0,2026-12-16,92,False,verified_actual_sales
+DRNK_002,Ethiopian Coffee,Drinks,cup,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,45.0,45.0,48.0,2026-12-16,93,False,verified_actual_sales
+DRNK_001,Tej (Honey Wine),Drinks,glass,Wednesday,Cloudy,2,12,0,0,1,18.1,0.0,40.0,,,40.0,40.0,47.0,2026-12-16,94,False,verified_actual_sales
+BREK_001,Eggs & Toast,Breakfast,portion,Thursday,Cloudy,3,12,0,0,0,20.4,0.0,40.0,,,40.0,40.0,35.0,2026-12-17,47,False,verified_actual_sales
+DRNK_001,Tej (Honey Wine),Drinks,glass,Thursday,Cloudy,3,12,0,0,0,20.4,0.0,47.0,,,43.5,43.5,40.0,2026-12-17,48,False,verified_actual_sales
+KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Friday,Cloudy,4,12,0,0,1,18.9,0.0,,,,,,277.0,2026-12-18,5,False,verified_actual_sales
+KAG_BREK_001,Kaya Toast Set,Breakfast,portion,Saturday,Mainly Clear,5,12,1,1,0,17.5,0.0,277.0,,,277.0,277.0,344.0,2026-12-19,6,True,verified_actual_sales
+KAG_DRNK_002,Teh Tarik,Drinks,glass,Sunday,Cloudy,6,12,1,0,0,17.3,0.0,,,,,,635.0,2026-12-20,7,False,verified_actual_sales
+KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,Sunday,Cloudy,6,12,1,0,0,17.3,0.0,,,,,,320.0,2026-12-20,8,False,verified_actual_sales
+KAG_TRAD_003,Nasi Lemak,Traditional,portion,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,340.0,2026-12-20,9,False,verified_actual_sales
+KAG_TRAD_002,Cendol,Traditional,glass,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,330.0,2026-12-20,10,False,verified_actual_sales
+KAG_TRAD_001,Beef Rendang,Traditional,portion,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,320.0,2026-12-20,11,False,verified_actual_sales
+KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,330.0,2026-12-20,12,False,verified_actual_sales
+KAG_MODN_002,Mushroom Soup,Modern,portion,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,330.0,2026-12-20,13,False,verified_actual_sales
+KAG_MODN_001,Chicken Chop,Modern,portion,Sunday,Cloudy,6,12,1,1,0,17.3,0.0,,,,,,330.0,2026-12-20,14,False,verified_actual_sales
+KAG_MODN_003,Spaghetti Carbonara,Modern,portion,Tuesday,Partly Cloudy,1,12,0,0,0,17.9,0.0,330.0,,,330.0,330.0,280.0,2026-12-22,44,False,verified_actual_sales
+KAG_MODN_002,Mushroom Soup,Modern,portion,Tuesday,Partly Cloudy,1,12,0,0,0,17.9,0.0,330.0,,,330.0,330.0,280.0,2026-12-22,45,False,verified_actual_sales
+KAG_MODN_001,Chicken Chop,Modern,portion,Tuesday,Partly Cloudy,1,12,0,0,0,17.9,0.0,330.0,,,330.0,330.0,289.98,2026-12-22,46,False,verified_actual_sales

@@ -1,0 +1,2 @@
+CREATE DATABASE smart_food_prep
+    WITH ENCODING 'UTF8';

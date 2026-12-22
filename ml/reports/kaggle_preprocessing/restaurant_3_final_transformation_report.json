@@ -1,0 +1,45 @@
+{
+    "restaurant_id": 3,
+    "source_records": 208,
+    "final_records": 208,
+    "unique_dishes": 9,
+    "columns": 25,
+    "column_order_matches_project": true,
+    "quantity_sold_total": 57027,
+    "historical_feature_availability": {
+        "lag_1_sales": {
+            "available": 189,
+            "missing": 19
+        },
+        "lag_7_sales": {
+            "available": 82,
+            "missing": 126
+        },
+        "same_weekday_last_week": {
+            "available": 7,
+            "missing": 201
+        },
+        "rolling_7_service_avg": {
+            "available": 189,
+            "missing": 19
+        },
+        "rolling_14_service_avg": {
+            "available": 189,
+            "missing": 19
+        }
+    },
+    "missing_source_information": [
+        "holiday information",
+        "holiday names",
+        "fasting-day information",
+        "temperature",
+        "precipitation",
+        "prepared quantities",
+        "sold-out status"
+    ],
+    "weather_mapping": "Dominant observed Sunny, Cloudy, or Rainy",
+    "historical_feature_grouping": "item_id and service_period",
+    "same_weekday_last_week": "Exact calendar date match, seven days earlier",
+    "rolling_features": "Previous observed service records, excluding current record",
+    "original_project_dataset_modified": false
+}

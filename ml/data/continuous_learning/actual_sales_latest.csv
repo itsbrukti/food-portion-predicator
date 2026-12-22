@@ -1,0 +1,90 @@
+source_record_id,restaurant_id,item_id,item_code,item_name,category,unit,service_date,service_period,sold_qty,sold_out_flag,is_verified,prediction_item_id
+1,1,26,BREK_001,Eggs & Toast,Breakfast,portion,2026-11-27,All-day,42.00,True,True,
+98,1,28,BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,2026-11-27,All-day,40.00,False,True,47
+99,1,27,BREK_002,Pancakes,Breakfast,portion,2026-11-27,All-day,42.00,False,True,46
+122,1,28,BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,2026-11-28,All-day,40.00,False,True,9
+123,1,27,BREK_002,Pancakes,Breakfast,portion,2026-11-28,All-day,40.00,False,True,8
+124,1,26,BREK_001,Eggs & Toast,Breakfast,portion,2026-11-28,All-day,40.00,False,True,7
+118,1,32,DRNK_004,Soft Drink,Drinks,bottle,2026-11-29,All-day,40.00,False,True,16
+119,1,31,DRNK_003,Fresh Juice,Drinks,glass,2026-11-29,All-day,40.00,False,True,15
+120,1,30,DRNK_002,Ethiopian Coffee,Drinks,cup,2026-11-29,All-day,50.00,False,True,14
+121,1,29,DRNK_001,Tej (Honey Wine),Drinks,glass,2026-11-29,All-day,40.00,False,True,13
+2,1,29,DRNK_001,Tej (Honey Wine),Drinks,glass,2026-11-30,All-day,50.00,True,True,
+49,1,25,MODN_010,French Fries,Modern,portion,2026-11-30,All-day,40.00,False,True,89
+50,1,24,MODN_009,Caesar Salad,Modern,portion,2026-11-30,All-day,35.00,False,True,88
+51,1,23,MODN_008,Grilled Chicken,Modern,portion,2026-11-30,All-day,35.00,False,True,87
+52,1,22,MODN_007,Fried Rice,Modern,portion,2026-11-30,All-day,35.00,False,True,86
+53,1,21,MODN_006,Pasta Alfredo,Modern,portion,2026-11-30,All-day,35.00,False,True,85
+54,1,20,MODN_005,Pasta Bolognese,Modern,portion,2026-11-30,All-day,35.00,False,True,84
+55,1,19,MODN_004,Club Sandwich,Modern,piece,2026-11-30,All-day,35.00,False,True,83
+56,1,18,MODN_003,Beef Burger,Modern,piece,2026-11-30,All-day,34.00,False,True,82
+57,1,17,MODN_002,Pizza BBQ Chicken,Modern,piece,2026-11-30,All-day,35.00,False,True,81
+58,1,16,MODN_001,Pizza Margherita,Modern,piece,2026-11-30,All-day,36.00,False,True,80
+95,1,32,DRNK_004,Soft Drink,Drinks,bottle,2026-11-30,All-day,40.00,False,True,101
+96,1,31,DRNK_003,Fresh Juice,Drinks,glass,2026-11-30,All-day,40.00,False,True,100
+97,1,30,DRNK_002,Ethiopian Coffee,Drinks,cup,2026-11-30,All-day,40.00,False,True,99
+100,1,15,TRAD_015,Vegetarian Combo,Traditional,portion,2026-11-30,All-day,50.00,False,True,79
+101,1,14,TRAD_014,Lamb Tibs,Traditional,portion,2026-11-30,All-day,50.00,False,True,78
+102,1,13,TRAD_013,Teff Injera (plain),Traditional,piece,2026-11-30,All-day,50.00,False,True,77
+103,1,12,TRAD_012,Ful (Fava Beans),Traditional,portion,2026-11-30,All-day,50.00,False,True,76
+104,1,11,TRAD_011,Chechebsa,Traditional,portion,2026-11-30,All-day,50.00,False,True,75
+105,1,10,TRAD_010,Kategna,Traditional,piece,2026-11-30,All-day,50.00,False,True,74
+106,1,9,TRAD_009,Beyaynetu (Fasting Platter),Traditional,portion,2026-11-30,All-day,49.00,False,True,73
+107,1,8,TRAD_008,Alicha Wat (Chicken),Traditional,portion,2026-11-30,All-day,50.00,False,True,72
+108,1,7,TRAD_007,Firfir,Traditional,portion,2026-11-30,All-day,50.00,False,True,71
+109,1,6,TRAD_006,Gomen (Collard Greens),Traditional,portion,2026-11-30,All-day,50.00,False,True,70
+110,1,5,TRAD_005,Misir Wat,Traditional,portion,2026-11-30,All-day,50.00,False,True,69
+111,1,4,TRAD_004,Kitfo,Traditional,portion,2026-11-30,All-day,50.00,False,True,68
+112,1,3,TRAD_003,Tibs (Beef),Traditional,portion,2026-11-30,All-day,60.00,False,True,67
+113,1,2,TRAD_002,Doro Wat,Traditional,portion,2026-11-30,All-day,60.00,False,True,66
+114,1,1,TRAD_001,Injera with Shiro,Traditional,portion,2026-11-30,All-day,60.00,False,True,65
+115,1,28,BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,2026-11-30,All-day,40.00,False,True,50
+116,1,27,BREK_002,Pancakes,Breakfast,portion,2026-11-30,All-day,40.00,False,True,49
+117,1,26,BREK_001,Eggs & Toast,Breakfast,portion,2026-11-30,All-day,40.00,False,True,48
+3,1,26,BREK_001,Eggs & Toast,Breakfast,portion,2026-12-16,All-day,35.00,True,True,
+4,1,1,TRAD_001,Injera with Shiro,Traditional,portion,2026-12-16,All-day,15.00,False,True,
+65,1,15,TRAD_015,Vegetarian Combo,Traditional,portion,2026-12-16,All-day,40.00,False,True,135
+66,1,14,TRAD_014,Lamb Tibs,Traditional,portion,2026-12-16,All-day,30.00,False,True,134
+67,1,13,TRAD_013,Teff Injera (plain),Traditional,piece,2026-12-16,All-day,40.00,False,True,133
+68,1,12,TRAD_012,Ful (Fava Beans),Traditional,portion,2026-12-16,All-day,40.00,False,True,132
+69,1,11,TRAD_011,Chechebsa,Traditional,portion,2026-12-16,All-day,30.00,False,True,131
+70,1,10,TRAD_010,Kategna,Traditional,piece,2026-12-16,All-day,40.00,False,True,130
+71,1,9,TRAD_009,Beyaynetu (Fasting Platter),Traditional,portion,2026-12-16,All-day,40.00,False,True,129
+72,1,8,TRAD_008,Alicha Wat (Chicken),Traditional,portion,2026-12-16,All-day,45.00,False,True,128
+73,1,7,TRAD_007,Firfir,Traditional,portion,2026-12-16,All-day,35.00,False,True,127
+74,1,6,TRAD_006,Gomen (Collard Greens),Traditional,portion,2026-12-16,All-day,40.00,False,True,126
+75,1,5,TRAD_005,Misir Wat,Traditional,portion,2026-12-16,All-day,40.00,False,True,125
+76,1,4,TRAD_004,Kitfo,Traditional,portion,2026-12-16,All-day,38.00,False,True,124
+77,1,3,TRAD_003,Tibs (Beef),Traditional,portion,2026-12-16,All-day,33.00,False,True,123
+78,1,2,TRAD_002,Doro Wat,Traditional,portion,2026-12-16,All-day,34.90,False,True,122
+79,1,25,MODN_010,French Fries,Modern,portion,2026-12-16,All-day,45.00,False,True,120
+80,1,24,MODN_009,Caesar Salad,Modern,portion,2026-12-16,All-day,38.00,False,True,119
+81,1,23,MODN_008,Grilled Chicken,Modern,portion,2026-12-16,All-day,37.00,False,True,118
+82,1,22,MODN_007,Fried Rice,Modern,portion,2026-12-16,All-day,37.00,False,True,117
+83,1,21,MODN_006,Pasta Alfredo,Modern,portion,2026-12-16,All-day,37.00,False,True,116
+84,1,20,MODN_005,Pasta Bolognese,Modern,portion,2026-12-16,All-day,38.00,False,True,115
+85,1,19,MODN_004,Club Sandwich,Modern,piece,2026-12-16,All-day,36.00,False,True,114
+86,1,18,MODN_003,Beef Burger,Modern,piece,2026-12-16,All-day,36.00,False,True,113
+87,1,17,MODN_002,Pizza BBQ Chicken,Modern,piece,2026-12-16,All-day,38.00,False,True,112
+88,1,16,MODN_001,Pizza Margherita,Modern,piece,2026-12-16,All-day,37.00,False,True,111
+89,1,28,BREK_003,Ethiopian Breakfast Combo,Breakfast,portion,2026-12-16,All-day,38.00,False,True,106
+90,1,27,BREK_002,Pancakes,Breakfast,portion,2026-12-16,All-day,35.00,False,True,105
+91,1,32,DRNK_004,Soft Drink,Drinks,bottle,2026-12-16,All-day,40.00,False,True,110
+92,1,31,DRNK_003,Fresh Juice,Drinks,glass,2026-12-16,All-day,35.00,False,True,109
+93,1,30,DRNK_002,Ethiopian Coffee,Drinks,cup,2026-12-16,All-day,48.00,False,True,108
+94,1,29,DRNK_001,Tej (Honey Wine),Drinks,glass,2026-12-16,All-day,47.00,False,True,107
+47,1,26,BREK_001,Eggs & Toast,Breakfast,portion,2026-12-17,All-day,35.00,False,True,102
+48,1,29,DRNK_001,Tej (Honey Wine),Drinks,glass,2026-12-17,All-day,40.00,False,True,103
+5,1,33,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,2026-12-18,All-day,277.00,False,True,136
+6,1,33,KAG_BREK_001,Kaya Toast Set,Breakfast,portion,2026-12-19,All-day,344.00,True,True,138
+7,1,35,KAG_DRNK_002,Teh Tarik,Drinks,glass,2026-12-20,All-day,635.00,False,True,140
+8,1,34,KAG_DRNK_001,Iced Lemon Tea,Drinks,glass,2026-12-20,All-day,320.00,False,True,139
+9,1,41,KAG_TRAD_003,Nasi Lemak,Traditional,portion,2026-12-20,All-day,340.00,False,True,143
+10,1,40,KAG_TRAD_002,Cendol,Traditional,glass,2026-12-20,All-day,330.00,False,True,142
+11,1,39,KAG_TRAD_001,Beef Rendang,Traditional,portion,2026-12-20,All-day,320.00,False,True,141
+12,1,38,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,2026-12-20,All-day,330.00,False,True,146
+13,1,37,KAG_MODN_002,Mushroom Soup,Modern,portion,2026-12-20,All-day,330.00,False,True,145
+14,1,36,KAG_MODN_001,Chicken Chop,Modern,portion,2026-12-20,All-day,330.00,False,True,144
+44,1,38,KAG_MODN_003,Spaghetti Carbonara,Modern,portion,2026-12-22,All-day,280.00,False,True,155
+45,1,37,KAG_MODN_002,Mushroom Soup,Modern,portion,2026-12-22,All-day,280.00,False,True,154
+46,1,36,KAG_MODN_001,Chicken Chop,Modern,portion,2026-12-22,All-day,289.98,False,True,153

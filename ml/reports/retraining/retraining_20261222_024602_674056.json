@@ -1,0 +1,316 @@
+{
+  "run_at": "2026-12-22T02:46:03.138189",
+  "status": "deployed",
+  "kaggle_rows_used": 208,
+  "actual_sales_rows_total": 89,
+  "actual_sales_rows_training": 89,
+  "training_dataset_rows": 297,
+  "training_target": "actual sold_qty for operational rows; quantity_sold for Kaggle rows",
+  "predicted_values_used_as_targets": false,
+  "minimum_actual_sales_threshold": 0,
+  "deployed_version": "20261222_024602_674056",
+  "candidate_holdout_mae": 171.2174,
+  "validation_metrics": {
+    "name": "RandomForest (VAL)",
+    "MAE": 106.7263,
+    "RMSE": 135.0828,
+    "R2": 0.569
+  },
+  "test_metrics": {
+    "name": "RandomForest (TEST)",
+    "MAE": 171.2174,
+    "RMSE": 202.5856,
+    "R2": -0.4042
+  },
+  "baseline_test_metrics": {
+    "name": "Historical Baseline (TEST)",
+    "MAE": 210.6799,
+    "RMSE": 230.3864,
+    "R2": -0.816
+  },
+  "operational_test_metrics": {
+    "name": "RandomForest (Operational TEST)",
+    "MAE": 182.719,
+    "RMSE": 205.6926,
+    "R2": -2.4493,
+    "rows": 89
+  },
+  "overall_test_bias": 134.7831,
+  "per_item_test_error_analysis": {
+    "Alicha Wat (Chicken)": {
+      "MAE": 203.568,
+      "RMSE": 211.472,
+      "Bias": 203.568
+    },
+    "Beef Burger": {
+      "MAE": 178.116,
+      "RMSE": 179.177,
+      "Bias": 178.116
+    },
+    "Beef Rendang": {
+      "MAE": 38.827,
+      "RMSE": 41.146,
+      "Bias": 38.827
+    },
+    "Beyaynetu (Fasting Platter)": {
+      "MAE": 206.568,
+      "RMSE": 213.836,
+      "Bias": 206.568
+    },
+    "Caesar Salad": {
+      "MAE": 160.225,
+      "RMSE": 160.465,
+      "Bias": 160.225
+    },
+    "Cendol": {
+      "MAE": 136.866,
+      "RMSE": 156.194,
+      "Bias": 127.575
+    },
+    "Chechebsa": {
+      "MAE": 211.068,
+      "RMSE": 216.858,
+      "Bias": 211.068
+    },
+    "Chicken Chop": {
+      "MAE": 81.303,
+      "RMSE": 104.495,
+      "Bias": -45.188
+    },
+    "Club Sandwich": {
+      "MAE": 177.201,
+      "RMSE": 178.258,
+      "Bias": 177.201
+    },
+    "Doro Wat": {
+      "MAE": 203.42,
+      "RMSE": 208.875,
+      "Bias": 203.42
+    },
+    "Eggs & Toast": {
+      "MAE": 207.499,
+      "RMSE": 241.123,
+      "Bias": 207.499
+    },
+    "Ethiopian Breakfast Combo": {
+      "MAE": 180.546,
+      "RMSE": 201.312,
+      "Bias": 180.546
+    },
+    "Ethiopian Coffee": {
+      "MAE": 242.214,
+      "RMSE": 281.98,
+      "Bias": 242.214
+    },
+    "Firfir": {
+      "MAE": 208.568,
+      "RMSE": 215.019,
+      "Bias": 208.568
+    },
+    "French Fries": {
+      "MAE": 154.379,
+      "RMSE": 154.678,
+      "Bias": 154.379
+    },
+    "Fresh Juice": {
+      "MAE": 261.288,
+      "RMSE": 304.456,
+      "Bias": 261.288
+    },
+    "Fried Rice": {
+      "MAE": 160.725,
+      "RMSE": 160.938,
+      "Bias": 160.725
+    },
+    "Ful (Fava Beans)": {
+      "MAE": 206.068,
+      "RMSE": 213.224,
+      "Bias": 206.068
+    },
+    "Gomen (Collard Greens)": {
+      "MAE": 206.068,
+      "RMSE": 213.224,
+      "Bias": 206.068
+    },
+    "Grilled Chicken": {
+      "MAE": 160.725,
+      "RMSE": 160.938,
+      "Bias": 160.725
+    },
+    "Iced Lemon Tea": {
+      "MAE": 112.013,
+      "RMSE": 146.498,
+      "Bias": 112.013
+    },
+    "Injera with Shiro": {
+      "MAE": 176.755,
+      "RMSE": 191.654,
+      "Bias": 176.755
+    },
+    "Kategna": {
+      "MAE": 232.213,
+      "RMSE": 244.595,
+      "Bias": 232.213
+    },
+    "Kaya Toast Set": {
+      "MAE": 72.694,
+      "RMSE": 75.24,
+      "Bias": 72.694
+    },
+    "Kitfo": {
+      "MAE": 207.068,
+      "RMSE": 213.937,
+      "Bias": 207.068
+    },
+    "Lamb Tibs": {
+      "MAE": 211.068,
+      "RMSE": 216.858,
+      "Bias": 211.068
+    },
+    "Misir Wat": {
+      "MAE": 206.068,
+      "RMSE": 213.224,
+      "Bias": 206.068
+    },
+    "Mushroom Soup": {
+      "MAE": 77.375,
+      "RMSE": 86.228,
+      "Bias": 1.245
+    },
+    "Nasi Lemak": {
+      "MAE": 116.382,
+      "RMSE": 204.834,
+      "Bias": -85.105
+    },
+    "Pancakes": {
+      "MAE": 180.72,
+      "RMSE": 201.068,
+      "Bias": 180.72
+    },
+    "Pasta Alfredo": {
+      "MAE": 160.725,
+      "RMSE": 160.938,
+      "Bias": 160.725
+    },
+    "Pasta Bolognese": {
+      "MAE": 160.225,
+      "RMSE": 160.465,
+      "Bias": 160.225
+    },
+    "Pizza BBQ Chicken": {
+      "MAE": 176.201,
+      "RMSE": 177.376,
+      "Bias": 176.201
+    },
+    "Pizza Margherita": {
+      "MAE": 176.201,
+      "RMSE": 177.264,
+      "Bias": 176.201
+    },
+    "Soft Drink": {
+      "MAE": 248.168,
+      "RMSE": 288.821,
+      "Bias": 248.168
+    },
+    "Spaghetti Carbonara": {
+      "MAE": 86.267,
+      "RMSE": 115.603,
+      "Bias": -86.267
+    },
+    "Teff Injera (plain)": {
+      "MAE": 232.213,
+      "RMSE": 244.595,
+      "Bias": 232.213
+    },
+    "Teh Tarik": {
+      "MAE": 207.802,
+      "RMSE": 319.114,
+      "Bias": -157.87
+    },
+    "Tej (Honey Wine)": {
+      "MAE": 233.44,
+      "RMSE": 274.33,
+      "Bias": 233.44
+    },
+    "Tibs (Beef)": {
+      "MAE": 204.37,
+      "RMSE": 209.587,
+      "Bias": 204.37
+    },
+    "Vegetarian Combo": {
+      "MAE": 206.068,
+      "RMSE": 213.224,
+      "Bias": 206.068
+    }
+  },
+  "robustness_analysis": {
+    "weekend": {
+      "0": {
+        "rows": 85,
+        "MAE": 167.3157,
+        "RMSE": 181.9434
+      },
+      "1": {
+        "rows": 24,
+        "MAE": 185.0359,
+        "RMSE": 262.9694
+      }
+    },
+    "holiday": {
+      "0": {
+        "rows": 81,
+        "MAE": 169.1083,
+        "RMSE": 202.4418
+      },
+      "1": {
+        "rows": 28,
+        "MAE": 177.3189,
+        "RMSE": 203.0008
+      }
+    },
+    "weather": {
+      "Cloudy": {
+        "rows": 54,
+        "MAE": 155.346,
+        "RMSE": 183.4247
+      },
+      "Mainly Clear": {
+        "rows": 14,
+        "MAE": 156.77,
+        "RMSE": 161.9256
+      },
+      "Partly Cloudy": {
+        "rows": 3,
+        "MAE": 108.0865,
+        "RMSE": 108.2926
+      },
+      "Rainy": {
+        "rows": 6,
+        "MAE": 113.5014,
+        "RMSE": 142.8088
+      },
+      "Sunny": {
+        "rows": 6,
+        "MAE": 59.6524,
+        "RMSE": 93.9233
+      },
+      "Unknown": {
+        "rows": 26,
+        "MAE": 258.3098,
+        "RMSE": 282.781
+      }
+    }
+  },
+  "evaluation_split": {
+    "train_rows": 151,
+    "val_rows": 37,
+    "test_rows": 109,
+    "train_end_date": "2024-10-03",
+    "val_start_date": "2024-10-04",
+    "val_end_date": "2024-11-25",
+    "test_start_date": "2024-11-26",
+    "test_end_date": "2026-12-22"
+  },
+  "message": "Model retrained after actual-sales save using all accumulated actual-sales rows.",
+  "training_dataset_snapshot": "ml\\data\\continuous_learning\\combined_training_dataset_latest.csv"
+}

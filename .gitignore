@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+backend/.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+frontend/dist/
+*.db
+*.sqlite
